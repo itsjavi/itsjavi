@@ -15,7 +15,7 @@ them are open source.
   </tr>
   <tr>
     <td align="center" valign="top" width="25%"><a href="https://pokepc.net/"><img src="assets/icons/pokepc.png" width="64" height="64" alt=""><br><b>PokéPC</b></a><br><sub>Pokédex tracker and trainer network</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://itsjavi.com/lumiose/"><img src="assets/icons/lumiose.png" width="64" height="64" alt=""><br><b>Lumiose</b></a><br><sub>Feels like React, runs like vanilla JS</sub></td>
+    <td align="center" valign="top" width="25%"><a href="https://lumiose.dev/"><img src="assets/icons/lumiose.png" width="64" height="64" alt=""><br><b>Lumiose</b></a><br><sub>Feels like React, runs like vanilla JS</sub></td>
     <td align="center" valign="top" width="25%"><a href="https://itsjavi.com/storylite/"><img src="assets/icons/storylite.png" width="64" height="64" alt=""><br><b>StoryLite</b></a><br><sub>A lightweight Storybook alternative</sub></td>
     <td align="center" valign="top" width="25%"><a href="https://itsjavi.com/projects/libraries/"><img src="assets/icons/libraries.png" width="64" height="64" alt=""><br><b>Libraries</b></a><br><sub>9 small packages</sub></td>
   </tr>
